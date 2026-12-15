@@ -3,8 +3,6 @@ import pygame
 from PIL import Image, ImageTk
 import tkinter as tk
 
-# The folder this file is in, so the songs and pictures are found
-# even if you run the program from a different folder
 folder = os.path.dirname(os.path.abspath(__file__))
 
 window = tk.Tk()
@@ -12,8 +10,6 @@ window.geometry("400x620")
 window.title("Song player")
 
 pygame.mixer.init()
-
-# Album art shows here once a song is picked
 img_store = tk.Label(window, bg="white")
 img_store.pack(fill="both", expand=True)
 
